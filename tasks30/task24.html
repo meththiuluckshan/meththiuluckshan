@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<div draggable="true" ondragstart="drag(event)" id="box" style="width:100px;height:100px;background:red;">hii</div>
+
+<div ondrop="drop(event)" ondragover="allowDrop(event)" style="width:200px;height:200px;border:1px solid black;background:rgb(0, 128, 255);">hello</div>
+
+<script>
+function allowDrop(event)
+   {
+    event.preventDefault();
+   }
+
+function drag(event)
+   {
+    event.dataTransfer.setData("text", event.target.id);
+   }
+
+function drop(event)
+   {
+    event.preventDefault();
+    let data = event.dataTransfer.getData("text");
+    event.target.appendChild(document.getElementById(data));
+   }
+</script>
+
+</body>
+</html>

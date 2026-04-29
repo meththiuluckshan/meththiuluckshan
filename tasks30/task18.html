@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input type="text" id="search" onkeyup="searchTable()" placeholder="Search...">
+
+<table border="1" id="myTable">
+<tr><td>Apple</td></tr>
+<tr><td>Banana</td></tr>
+<tr><td>Orange</td></tr>
+</table>
+
+<script>
+function searchTable(){
+    let input = document.getElementById("search").value.toLowerCase();
+    let table = document.getElementById("myTable");
+    let tr = table.getElementsByTagName("tr");
+
+    for(let i=0;i<tr.length;i++){
+        let text = tr[i].innerText.toLowerCase();
+        tr[i].style.display = text.includes(input) ? "" : "none";
+    }
+}
+</script>
+
+</body>
+</html>

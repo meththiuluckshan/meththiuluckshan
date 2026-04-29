@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input type="text" id="city" placeholder="Enter city">
+<button onclick="getWeather()">Get Weather</button>
+
+<p id="weather"></p>
+
+<script>
+function getWeather(){
+    let city = document.getElementById("city").value;
+    fetch(`https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=YOUR_API_KEY`)
+    .then(response => response.json())
+    .then(data => {
+        document.getElementById("weather").innerHTML =
+        "Temperature: " + data.main.temp;
+    });
+}
+</script>
+
+</body>
+</html>

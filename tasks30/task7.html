@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Toggle Password</title>
+
+    <style>
+      body
+      {
+       font-family: Arial;
+       display: flex;
+       justify-content: center;
+       align-items: center;
+       height: 100vh;
+       background: #f2f2f2;
+      }
+
+     .container
+      {
+       position: relative;
+      }
+
+     input
+      {
+       padding: 10px;
+       font-size: 16px;
+       width: 250px;
+      }
+
+     .eye
+      {
+       position: absolute;
+       right: 10px;
+       top: 50%;
+       transform: translateY(-50%);
+       cursor: pointer;
+       transition: transform 0.3s;
+      }
+
+/* animation */
+     .eye:hover
+      {
+       transform: translateY(-50%) scale(1.2);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <input type="password" id="password" placeholder="Enter password">
+      <span class="eye" onclick="togglePassword()">👁️</span>
+    </div>
+    <script>
+    function togglePassword()
+      {
+        let pass = document.getElementById("password");
+
+       if(pass.type === "password")
+       {
+          pass.type = "text";
+       } 
+      else
+       {
+         pass.type = "password";
+       }
+    }
+  </script>
+
+</body>
+</html>

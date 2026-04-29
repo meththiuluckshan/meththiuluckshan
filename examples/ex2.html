@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<head>
+    <title>javascript syntax demo</title>
+</head>
+<body>
+
+    <h2>havascript test</h2>
+    <button onclick="runcode()"> click me </button>
+    <p id="output"></p>
+    <script>
+        let name="meththiuluckshan"
+        let age="23"
+        function runcode() 
+        {
+            let mess;
+            if(age>=18)
+            {
+                mess="adult";
+            }
+
+            else 
+            {
+                mess="child";  
+            }
+
+            let fru=["banaanaa","stroberry","apple"];
+            let per=
+            {
+                name:name ,
+                age:age 
+            };
+
+            document.getElementById("output").innerHTML=
+            "Name:"+per.name + "<br>"+  
+            "Age:"+per.age + "<br>" +
+            "status:"+mess +  "<br>" +
+            "frut:" + fru[1]
+            ;
+
+        }
+    </script>
+</body>

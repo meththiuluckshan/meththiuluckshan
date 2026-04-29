@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<form onsubmit="return validateForm()">
+    Name: <input type="text" id="name"><br><br>
+    Email: <input type="text" id="email"><br><br>
+    Password: <input type="password" id="password"><br><br>
+    Confirm Password: <input type="password" id="confirm"><br><br>
+    <button type="submit">Register</button>
+</form>
+
+<p id="error" style="color:red;"></p>
+<p id="suc" style="color:rgb(17, 0, 255);"></p>
+
+<script>
+function validateForm() {
+    let email = document.getElementById("email").value;
+    let password = document.getElementById("password").value;
+    let confirm = document.getElementById("confirm").value;
+
+    if (!email.includes("@gmail.com"))
+    {
+        document.getElementById("error").innerHTML = "Invalid email";
+        return false;
+    }
+
+    if (password.length < 6) 
+    {
+        document.getElementById("error").innerHTML = "Password must be 6 characters";
+        return false;
+    }
+
+    if (password != confirm) 
+    {
+        document.getElementById("error").innerHTML = "Passwords do not match";
+        return false;
+    }
+  
+    else 
+    {
+        document.getElementById("suc").innerHTML = "Success fully";
+        return false;
+    }
+    return true;
+}
+</script>
+
+</body>
+</html>

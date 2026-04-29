@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio Hero</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Poppins", sans-serif;
+    }
+
+    body {
+      background: #f3f3f6;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 60px auto;
+      background: #fff;
+      border-radius: 20px;
+      padding: 40px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Gradient side bars */
+    .container::before,
+    .container::after {
+      content: "";
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      width: 200px;
+      height: 200px;
+      z-index: 0;
+    }
+
+    .container::before {
+      left: -100px;
+      background: linear-gradient(135deg, #5f2cff, #7b61ff);
+      border-radius: 50%;
+    }
+
+    .container::after {
+      right: -100px;
+      background: linear-gradient(135deg, #ff4ecd, #ff7aa2);
+      border-radius: 50%;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 40px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .logo {
+      font-weight: 700;
+      color: #5f2cff;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #555;
+      font-size: 14px;
+    }
+
+    .hire-btn {
+      background: linear-gradient(135deg, #5f2cff, #ff4ecd);
+      border: none;
+      color: #fff;
+      padding: 10px 18px;
+      border-radius: 20px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-text {
+      max-width: 50%;
+    }
+
+    .hero-text small {
+      color: #7b61ff;
+      letter-spacing: 1px;
+    }
+
+    .hero-text h1 {
+      font-size: 42px;
+      margin: 15px 0;
+      color: #222;
+    }
+
+    .buttons {
+      margin-top: 20px;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #5f2cff, #7b61ff);
+      color: #fff;
+      padding: 12px 20px;
+      border-radius: 25px;
+      border: none;
+      margin-right: 10px;
+      cursor: pointer;
+    }
+
+    .btn-secondary {
+      background: transparent;
+      border: none;
+      color: #555;
+      cursor: pointer;
+    }
+
+    .hero-img {
+      position: relative;
+      max-width: 45%;
+    }
+
+    .hero-img img {
+      width: 100%;
+      border-radius: 20px;
+    }
+
+    /* Decorative circle behind image */
+    .hero-img::before {
+      content: "";
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      background: #eee;
+      border-radius: 50%;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      z-index: -1;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-text,
+      .hero-img {
+        max-width: 100%;
+      }
+
+      .hero-img {
+        margin-top: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <header>
+      <div class="logo">Mutecoder</div>
+      <nav>
+        <a href="#">Home</a>
+        <a href="#">Services</a>
+        <a href="#">Portfolio</a>
+        <a href="#">Testimony</a>
+        <a href="#">Contact</a>
+      </nav>
+      <button class="hire-btn">Hire Me →</button>
+    </header>
+
+    <section class="hero">
+      <div class="hero-text">
+        <small>DAVID FLASH</small>
+        <h1>Hello, my name’s Meththiuluckshan.<br>I’m graphic designer.</h1>
+
+        <div class="buttons">
+          <button class="btn-primary">Contact Me</button>
+          <button class="btn-secondary">Download CV</button>
+        </div>
+      </div>
+
+      <div class="hero-img">
+        <img src="b.png" alt="Sara">
+      </div>
+    </section>
+
+  </div>
+
+</body>
+</html>

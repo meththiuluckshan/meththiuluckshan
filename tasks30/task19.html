@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+Email: <input type="text" id="email"><br>
+Phone: <input type="text" id="phone"><br>
+<button onclick="validate()">Submit</button>
+
+<p id="msg"></p>
+
+<script>
+function validate(){
+    let email = document.getElementById("email").value;
+    let phone = document.getElementById("phone").value;
+
+    let emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+    let phoneRegex = /^[0-9]{10}$/;
+
+    if(!emailRegex.test(email)){
+        document.getElementById("msg").innerHTML = "Invalid Email";
+        return;
+    }
+
+    if(!phoneRegex.test(phone)){
+        document.getElementById("msg").innerHTML = "Invalid Phone";
+        return;
+    }
+
+    document.getElementById("msg").innerHTML = "Valid Input";
+}
+</script>
+
+</body>
+</html>

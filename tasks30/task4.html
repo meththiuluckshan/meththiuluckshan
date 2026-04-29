@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input type="text" id="nameInput" placeholder="Enter your name">
+<button onclick="displayText()">Submit</button>
+
+<p id="output"></p>
+
+<script>
+function displayText() {
+    let text = document.getElementById("nameInput").value;
+    document.getElementById("output").innerHTML = text.toUpperCase();
+    document.getElementById("nameInput").value = "";
+}
+</script>
+
+</body>
+</html>

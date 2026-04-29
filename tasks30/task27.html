@@ -1,0 +1,133 @@
+
+<!DOCTYPE html>
+<html>
+<body>
+
+<table>
+   <tr>
+      <th>
+         Add Items
+      </th>
+      <th>
+         Remove Items
+      </th>
+      <th>
+         Quantity
+     </th>
+   </tr>
+   <tr>
+      <td>
+         <button onclick="add1()">Add Item 1: $07</button>
+      </td>
+      <td>
+         <button onclick="rem1()">Remove Item 1: $07</button>
+      </td>
+      <td>
+        <p>Item1 Quatity:<span id="q1">0</span></p>
+     </td>
+   </tr>
+   <tr>
+      <td>
+         <button onclick="add2()">Add Item 2: $10</button>
+      </td>
+      <td>
+         <button onclick="rem2()">Remove Item 2: $10</button>
+      </td>
+      <td>
+        <p>Item2 Quatity:<span id="q2">0</span></p>
+     </td>
+   </tr>
+   <tr>
+      <td>
+         <button onclick="add3()">Add Item 3: $05</button>
+      </td>
+      <td>
+         <button onclick="rem3()">Remove Item 3: $05</button>
+      </td>
+      <td>
+        <p>Item3 Quatity:<span id="q3">0</span></p>
+     </td>
+   </tr>
+   <tr>
+      <td>
+         <button onclick="add4()">Add Item 4: $03</button>
+      </td>
+      <td>
+         <button onclick="rem4()">Remove Item 4: $03</button>
+      </td>
+      <td>
+        <p>Item4 Quatity:<span id="q4">0</span></p>
+     </td>
+   </tr>
+</table>
+   
+<p>Total: $<span id="total">0</span></p>
+
+<script>
+let total = 0;
+let q1 = 0;
+let q2 = 0;
+let q3 = 0;
+let q4 = 0;
+function add1()
+   {
+    total += 7;
+    q1 += 1;
+    document.getElementById("total").innerHTML = total;
+    document.getElementById("q1").innerHTML = q1;
+   }
+function add2()
+   {
+    total += 10;
+    q2 += 1;
+    document.getElementById("total").innerHTML = total;
+    document.getElementById("q2").innerHTML = q2;
+   }   
+function add3()
+   {
+    total += 5;
+    q3 += 1;
+    document.getElementById("total").innerHTML = total;
+    document.getElementById("q3").innerHTML = q3;
+   }
+function add4()
+   {
+    total += 3;
+    q4 += 1;
+    document.getElementById("total").innerHTML = total;
+    document.getElementById("q4").innerHTML = q4;
+   }    
+   
+   
+function rem1()
+   {
+    total -= 7;
+    q1 -= 1;
+    document.getElementById("total").innerHTML = total;
+    document.getElementById("q1").innerHTML = q1;
+   }
+function rem2()
+   {
+    total -= 10;
+    q2 -= 1;
+    document.getElementById("total").innerHTML = total;
+    document.getElementById("q2").innerHTML = q2;
+   }   
+function rem3()
+   {
+    total -= 5;
+    q3 -= 1;
+    document.getElementById("total").innerHTML = total;
+    document.getElementById("q3").innerHTML = q3;
+   }
+function rem4()
+   {
+    total -= 3;
+    q4 -= 1;
+    document.getElementById("total").innerHTML = total;
+    document.getElementById("q4").innerHTML = q4;
+   }        
+</script>
+
+</body>
+</html>

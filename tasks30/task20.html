@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<button onclick="showMenu()">Menu</button>
+<div id="menu" style="display:none;">
+    <p>Profile</p>
+    <p>Settings</p>
+    <p>Logout</p>
+</div>
+
+<script>
+function showMenu(){
+    let menu = document.getElementById("menu");
+    menu.style.display = menu.style.display === "none" ? "block" : "none";
+}
+</script>
+
+</body>
+</html>

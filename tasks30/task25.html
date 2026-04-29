@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input type="file" onchange="previewImage(event)">
+<br><br>
+<img id="preview" width="200">
+
+<script>
+function previewImage(event)
+  {
+    let reader = new FileReader();
+    reader.onload = function()
+       {
+        document.getElementById("preview").src = reader.result;
+       }
+    reader.readAsDataURL(event.target.files[0]);
+  }
+</script>
+
+</body>
+</html>

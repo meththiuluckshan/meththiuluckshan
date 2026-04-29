@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<img src="t1.webp" id="img">
+<br><br>
+<button onclick="changeImage()">Change Image</button>
+<p id="suc">hi</p>
+<script>
+
+   
+    let images = [ "loc.jpg","my.jpg","phone.jpg"  ];
+    let i= 0;
+    let timer;  
+    
+    function changeImage()
+   { 
+     timer = setInterval (function()
+      {
+         i++;
+         if(i >=  images.length) 
+            i=0
+         document.getElementById("img").src = images[i];
+         document.getElementById("suc").innerHTML = images.length;
+      }
+      ,200);
+   }
+</script>
+
+</body>
+</html>

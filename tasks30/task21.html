@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<input type="text" id="task">
+<button onclick="addTask()">Add</button>
+<ul id="list"></ul>
+
+<script>
+function addTask(){
+    let task = document.getElementById("task").value;
+    let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+    tasks.push(task);
+    localStorage.setItem("tasks", JSON.stringify(tasks));
+    showTasks();
+}
+
+function showTasks(){
+    let tasks = JSON.parse(localStorage.getItem("tasks")) || [];
+    let list = document.getElementById("list");
+    list.innerHTML = "";
+    tasks.forEach(t=>{
+        let li = document.createElement("li");
+        li.innerText = t;
+        list.appendChild(li);
+    });
+}
+
+showTasks();
+</script>
+
+</body>
+</html>

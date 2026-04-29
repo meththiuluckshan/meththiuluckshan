@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>Product Price: $10</p>
+<button onclick="addCart()">Add to Cart</button>
+
+<p>Total: $<span id="total">0</span></p>
+
+<script>
+let total = 0;
+function addCart(){
+    total += 10;
+    document.getElementById("total").innerHTML = total;
+}
+</script>
+
+</body>
+</html>

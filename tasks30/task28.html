@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<div id="step1">
+    Name: <input type="text">
+    <button onclick="next()">Next</button>
+</div>
+
+<form  id="step2" style="display:none;" onsubmit="return sub()">
+
+    Email: <input type="text" id="email"><br><br>
+    <button onclick="prev()">Prev</button>
+    <button type="submit"  id="a" >Register</button>
+
+    <p id="msg"></p>
+</form>
+
+<script>
+function next()
+   {
+    document.getElementById("step1").style.display="none";
+    document.getElementById("step2").style.display="block";
+   }
+
+function prev()
+   {
+    document.getElementById("step1").style.display="block";
+    document.getElementById("step2").style.display="none";
+   }
+
+function sub()
+     {
+
+       let email = document.getElementById("email").value;
+
+       if (!email.includes("@"))
+        {
+          document.getElementById("msg").innerHTML = "Invalid email";
+          return false;
+        }  
+       else  
+        {
+          document.getElementById("msg").innerHTML="success"
+          return false;
+        }
+        return true;
+
+     }
+</script>
+
+</body>
+</html>
+
+
